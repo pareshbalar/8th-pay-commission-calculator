@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="dd7LBMSSNkDn6VwpKtwBdqEtPwZ8GqEfHsp0XcoKDco">
+<title>8th Pay Commission Arrears Calculator — How Much You Will Get</title>
+<meta name="description" content="Calculate your 8th Pay Commission arrears from the 1 January 2026 reference date. Honest figures at a realistic 1.83 fitment factor, not the inflated 2.86 everyone else uses.">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<link rel="canonical" href="https://8thpay.pages.dev/8th-pay-commission-arrears">
+<link rel="alternate" hreflang="en" href="https://8thpay.pages.dev/8th-pay-commission-arrears">
+<link rel="alternate" hreflang="hi" href="https://8thpay.pages.dev/hi/arrears">
+<link rel="alternate" hreflang="x-default" href="https://8thpay.pages.dev/8th-pay-commission-arrears">
+<meta property="og:type" content="website">
+<meta property="og:title" content="8th Pay Commission Arrears Calculator — How Much You Will Get">
+<meta property="og:description" content="Calculate your 8th Pay Commission arrears from the 1 January 2026 reference date. Honest figures at a realistic 1.83 fitment factor, not the inflated 2.86 everyone else uses.">
+<meta property="og:url" content="https://8thpay.pages.dev/8th-pay-commission-arrears">
+<meta property="og:locale" content="en_IN">
+<link rel="stylesheet" href="/s.css">
+</head>
+<body>
+<div class="utility">
+  <div class="wrap">
+    <span class="indep">Independent informational site. Not affiliated with the Government of India.</span>
+    <nav class="langs" aria-label="Language"><a href="/" aria-current="true" lang="en">English</a><a href="/hi/" lang="hi">हिन्दी</a></nav>
+  </div>
+</div>
+
+<div class="masthead">
+  <div class="wrap">
+    <a class="wordmark" href="/">
+      <span class="mark" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+      <span><b>8th Pay Commission Calculator</b><span>Revised pay, arrears and the real increase</span></span>
+    </a>
+    <a class="official" href="https://8cpc.gov.in" rel="external noopener" target="_blank">8th Central Pay Commission</a>
+  </div>
+</div>
+
+<nav class="sitenav" aria-label="Sections"><div class="wrap"><a href="/">Calculator</a><a href="/8th-pay-commission-fitment-factor">Fitment factor</a><a href="/8th-pay-commission-salary-hike">Salary hike</a><a href="/8th-pay-commission-arrears" aria-current="page">Arrears</a><a href="/8th-pay-commission-pension">Pension</a><a href="/8th-pay-commission-pay-matrix">Pay matrix</a><a href="/8th-pay-commission-da-merger">DA merger</a><a href="/pay-commission-history">History</a><a href="/about">About</a></div></nav>
+
+<div class="ticker">
+  <div class="wrap">
+    <b>Latest</b>
+    <span>JPMorgan projects a fitment factor of <strong>1.83</strong>, derived as (1 + 0.60) × 1.14 — the same real increase the 7th CPC delivered. No official figure has been announced. <time datetime="2026-12-05">5 December 2026</time></span>
+  </div>
+</div>
+
+<div class="wrap">
+<div class="pagehead">
+  <p class="eyebrow">Central Government employees · 8th CPC</p>
+  <h1>8th Pay Commission arrears: what you will actually receive</h1>
+  <p class="standfirst">Pay is expected to be revised from <b>1 January 2026</b> but paid much later, and the gap is settled as arrears. The size of that cheque depends almost entirely on one number nobody has announced yet.</p>
+</div>
+
+<div class="absorb" id="absorbBox"></div>
+
+<section id="calculator">
+  <h2>Calculate your arrears</h2>
+  <p class="sectionsub">Every figure assumes retrospective effect from 1 January 2026, the 8th CPC reference date.</p>
+
+  <div class="calc">
+    <div class="grid">
+      <div class="field">
+        <label for="aLevel">Pay level</label>
+        <select id="aLevel"></select>
+      </div>
+      <div class="field">
+        <label for="aBasic">Current basic pay</label>
+        <select id="aBasic"></select>
+      </div>
+      <div class="field">
+        <label for="aCity">City class <span class="hint">Determines your HRA rate</span></label>
+        <select id="aCity">
+          <option value="30">X — metro (30% HRA)</option>
+          <option value="20" selected>Y — tier 2 (20% HRA)</option>
+          <option value="10">Z — other (10% HRA)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="aImpl">Revised pay actually starts <span class="hint">JPMorgan assumes November 2027</span></label>
+        <select id="aImpl">
+          <option value="2027-07">July 2027 — 18 months</option>
+          <option value="2027-11" selected>November 2027 — 22 months</option>
+          <option value="2028-01">January 2028 — 24 months</option>
+          <option value="2028-04">April 2028 — 27 months</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="slider-box">
+      <div class="slider-head">
+        <label for="aFF"><strong>Fitment factor</strong></label>
+        <span class="ff" id="aFFVal">1.83</span>
+      </div>
+      <input type="range" id="aFF" min="1.60" max="3.83" step="0.01" value="1.83">
+      <div class="ticks"><span>1.60</span><span>2.00</span><span>2.57</span><span>3.20</span><span>3.83</span></div>
+      <div class="chips" id="chips"></div>
+      <p class="sectionsub" id="aNote" style="margin:12px 0 0;font-size:14px"></p>
+    </div>
+
+    <div class="results" aria-live="polite">
+      <div class="headline">
+        <span class="lbl">Total arrears</span>
+        <span class="val" id="aTotal">—</span>
+      </div>
+
+      <table class="out">
+        <tbody>
+          <tr><td>Gross today</td><td id="aGrossNow">—</td></tr>
+          <tr><td>Gross after revision</td><td id="aGrossNew">—</td></tr>
+          <tr class="tot"><td>Monthly difference</td><td id="aPerMonth">—</td></tr>
+          <tr class="muted"><td>Months of arrears</td><td><span id="aMonths">22</span></td></tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <p><strong>For comparison:</strong> at the 2.86 figure the media keeps repeating, the same calculation would promise <strong id="aInflated">—</strong>. That number is not going to arrive. It implies a 79% real increase, which no Indian pay commission has ever granted.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <h2>How arrears are calculated</h2>
+  <div class="formula">
+    arrears = (revised gross − current gross) × months from Jan 2026 to implementation
+  </div>
+  <p>There is no separate arrears formula. Arrears are simply the back-pay for every month you were entitled to revised pay but received the old amount. Three things decide the total:</p>
+
+  <h3>1. The reference date — settled</h3>
+  <p>The 8th CPC's reference date is <strong>1 January 2026</strong>. The 7th CPC followed the same pattern, taking effect from 1 January 2016 while its report was only submitted in November 2015 and implemented later in 2016. Retrospective effect is the norm, not a concession.</p>
+
+  <h3>2. The implementation month — unknown</h3>
+  <p>The commission has roughly 18 months from its November 2025 constitution, pointing to a report around mid-2027, followed by government acceptance and notification. JPMorgan's published assumption is that revised pay starts in <strong>November 2027</strong>, giving <strong>22 months</strong> of arrears from January 2026 to October 2027. That is an assumption, not an announcement.</p>
+
+  <h3>3. The fitment factor — unknown, and it dominates everything</h3>
+  <p>This is where almost every arrears estimate online goes wrong. Arrears scale directly with the monthly difference, and the monthly difference scales with the fitment factor. Use 2.86 instead of 1.83 and your arrears estimate roughly triples — on a figure with no official standing whatsoever.</p>
+
+  <div class="callout good">
+    <p><strong>Why our figures look smaller than everyone else's.</strong> They are not more pessimistic, they are more honest. A factor of 1.83 absorbs the 60% DA you already receive and adds a real 14% — the same real increase the 7th CPC delivered. Sites quoting 2.86 are implicitly promising a 79% real raise and simply not telling you that.</p>
+  </div>
+
+  <h3>What this cannot tell you</h3>
+  <p>Arrears may be paid in instalments rather than a lump sum — reports suggest the government is considering staggering the payout, as has happened before. Income tax is deducted on arrears in the year of receipt, though relief under Section 89(1) is available. Neither is modelled above.</p>
+</section>
+
+<section id="faq">
+  <h2>Frequently asked questions</h2>
+
+  <details><summary>Will arrears definitely be paid?</summary>
+  <div class="body"><p>If pay is revised with retrospective effect from 1 January 2026 — which is the stated reference date and follows the precedent of every recent commission — then arrears follow automatically. They are not a bonus; they are the difference you were already owed. What is uncertain is the amount and the payment schedule, not the principle.</p></div></details>
+
+  <details><summary>How many months of arrears will I get?</summary>
+  <div class="body"><p>It depends entirely on when revised pay actually starts. From the 1 January 2026 reference date: implementation in July 2027 gives 18 months, November 2027 gives 22 months, January 2028 gives 24 months. JPMorgan's estimate uses 22 months.</p></div></details>
+
+  <details><summary>Will arrears be paid in one instalment?</summary>
+  <div class="body"><p>Not necessarily. Reports in December 2026 suggest the government may stagger the payout across instalments to manage the fiscal impact, which has precedent. Nothing has been decided or announced.</p></div></details>
+
+  <details><summary>Is tax deducted on arrears?</summary>
+  <div class="body"><p>Yes. Arrears are taxable in the year they are received, which can push you into a higher slab. Relief under Section 89(1) of the Income Tax Act exists precisely for this situation and is claimed using Form 10E. The figures on this page are pre-tax.</p></div></details>
+
+  <details><summary>Do pensioners get arrears?</summary>
+  <div class="body"><p>Pension is revised using the same fitment factor applied to basic pension, so pensioners receive arrears on the same retrospective basis. The allowance components in the calculator above — HRA and transport allowance — do not apply to pension.</p></div></details>
+</section>
+
+<div class="related">
+  <a href="/"><b>Salary calculator</b><span>Your full revised pay, allowance by allowance.</span></a>
+  <a href="/8th-pay-commission-fitment-factor"><b>Fitment factor explained</b><span>Why the number driving your arrears is probably 1.83, not 2.86.</span></a>
+  <a href="/pay-commission-history"><b>Pay commission history</b><span>What every previous commission actually delivered.</span></a>
+  <a href="/hi/arrears" lang="hi"><b>हिन्दी में पढ़ें</b><span>एरियर कैलकुलेटर हिन्दी में।</span></a>
+</div>
+
+</div>
+<footer class="sitefoot">
+  <div class="wrap">
+    <div class="footcols">
+      <div>
+        <h4>8th Pay Commission Calculator</h4>
+        <p>An independent estimator for Central Government employees and pensioners. We show the real increase after DA absorption, not just the headline multiple.</p>
+        <p class="helpline">Current DA 63% · HRA 30/20/10<br>Reviewed 5 December 2026</p>
+      </div>
+      <div><h4>Calculators &amp; guides</h4><ul><li><a href="/">Salary calculator</a></li><li><a href="/8th-pay-commission-fitment-factor">Fitment factor</a></li><li><a href="/8th-pay-commission-salary-hike">Salary hike</a></li><li><a href="/8th-pay-commission-arrears">Arrears</a></li><li><a href="/8th-pay-commission-pension">Pension calculator</a></li><li><a href="/8th-pay-commission-pay-matrix">Pay matrix</a></li><li><a href="/8th-pay-commission-da-merger">DA merger</a></li><li><a href="/pay-commission-history">Pay commission history</a></li></ul></div>
+      <div><h4>Official portals</h4><ul><li><a href="https://8cpc.gov.in" rel="external noopener" target="_blank">8th Central Pay Commission</a></li><li><a href="https://doe.gov.in" rel="external noopener" target="_blank">Department of Expenditure</a></li><li><a href="https://finmin.gov.in" rel="external noopener" target="_blank">Ministry of Finance</a></li><li><a href="https://egazette.gov.in" rel="external noopener" target="_blank">Gazette of India</a></li><li><a href="https://pib.gov.in" rel="external noopener" target="_blank">Press Information Bureau</a></li><li><a href="https://dopt.gov.in" rel="external noopener" target="_blank">Personnel &amp; Training</a></li><li><a href="https://pensionersportal.gov.in" rel="external noopener" target="_blank">Pensioners' Portal</a></li></ul></div>
+      <div><h4>About this site</h4><ul><li><a href="/about">About &amp; methodology</a></li><li><a href="/disclaimer">Disclaimer</a></li><li><a href="/privacy-policy">Privacy policy</a></li><li><a href="/sitemap.xml">XML sitemap</a></li><li><a href="/hi/" lang="hi">हिन्दी में देखें</a></li></ul></div>
+    </div>
+    <div class="disclaimer"><b>Disclaimer.</b> This is an independent, unofficial estimator with no connection to the Government of India, the Ministry of Finance or the 8th Central Pay Commission. The commission has not announced a fitment factor, pay matrix, allowance structure or implementation date. Every figure here is a projection based on scenarios under public discussion, and must not be relied upon for financial decisions. For authoritative information refer only to the commission's own site, <a href="https://8cpc.gov.in" rel="external noopener" target="_blank">8cpc.gov.in</a>, and to official gazette notifications.</div>
+    <div class="colophon"><span>© 2026 8th Pay Commission Calculator</span><span>Reviewed 5 December 2026</span></div>
+  </div>
+</footer>
+
+<script src="/calc.js"></script>
+<script src="/page.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="dd7LBMSSNkDn6VwpKtwBdqEtPwZ8GqEfHsp0XcoKDco">
+<title>8th Pay Commission Pension Calculator — Revised Pension &amp; Arrears</title>
+<meta name="description" content="Calculate your revised pension under the 8th Pay Commission. Shows the real increase after Dearness Relief absorption — the figure the “67% pension hike” headlines leave out.">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<link rel="canonical" href="https://8thpay.pages.dev/8th-pay-commission-pension">
+<link rel="alternate" hreflang="en" href="https://8thpay.pages.dev/8th-pay-commission-pension">
+<link rel="alternate" hreflang="hi" href="https://8thpay.pages.dev/hi/pension">
+<link rel="alternate" hreflang="x-default" href="https://8thpay.pages.dev/8th-pay-commission-pension">
+<meta property="og:type" content="website">
+<meta property="og:title" content="8th Pay Commission Pension Calculator — Revised Pension &amp; Arrears">
+<meta property="og:description" content="Calculate your revised pension under the 8th Pay Commission. Shows the real increase after Dearness Relief absorption — the figure the “67% pension hike” headlines leave out.">
+<meta property="og:url" content="https://8thpay.pages.dev/8th-pay-commission-pension">
+<meta property="og:locale" content="en_IN">
+<link rel="stylesheet" href="/s.css">
+</head>
+<body>
+<div class="utility">
+  <div class="wrap">
+    <span class="indep">Independent informational site. Not affiliated with the Government of India.</span>
+    <nav class="langs" aria-label="Language"><a href="/" aria-current="true" lang="en">English</a><a href="/hi/" lang="hi">हिन्दी</a></nav>
+  </div>
+</div>
+
+<div class="masthead">
+  <div class="wrap">
+    <a class="wordmark" href="/">
+      <span class="mark" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+      <span><b>8th Pay Commission Calculator</b><span>Revised pay, arrears and the real increase</span></span>
+    </a>
+    <a class="official" href="https://8cpc.gov.in" rel="external noopener" target="_blank">8th Central Pay Commission</a>
+  </div>
+</div>
+
+<nav class="sitenav" aria-label="Sections"><div class="wrap"><a href="/">Calculator</a><a href="/8th-pay-commission-fitment-factor">Fitment factor</a><a href="/8th-pay-commission-salary-hike">Salary hike</a><a href="/8th-pay-commission-arrears">Arrears</a><a href="/8th-pay-commission-pension" aria-current="page">Pension</a><a href="/8th-pay-commission-pay-matrix">Pay matrix</a><a href="/8th-pay-commission-da-merger">DA merger</a><a href="/pay-commission-history">History</a><a href="/about">About</a></div></nav>
+
+<div class="ticker">
+  <div class="wrap">
+    <b>Latest</b>
+    <span>JPMorgan projects a fitment factor of <strong>1.83</strong>, derived as (1 + 0.60) × 1.14 — the same real increase the 7th CPC delivered. No official figure has been announced. <time datetime="2026-12-05">5 December 2026</time></span>
+  </div>
+</div>
+
+<div class="wrap">
+<div class="pagehead">
+  <p class="eyebrow">Central Government pensioners · 8th CPC</p>
+  <h1>8th Pay Commission pension calculator</h1>
+  <p class="standfirst">Pensioners are the clearest case of all. There is no HRA and no transport allowance — just basic pension plus Dearness Relief. Which means <b>the DA absorption everyone ignores is the whole story here.</b></p>
+</div>
+
+<div class="absorb" id="absorbBox"></div>
+
+<dl class="stats">
+  <div><dt>Current DR</dt><dd>63%<small>w.e.f. 1 July 2026</small></dd></div>
+  <div><dt>Minimum basic pension</dt><dd>₹9,000<small>₹14,670 with DR</small></dd></div>
+  <div class="ok"><dt>Projected minimum</dt><dd id="p_min">—<small>At the selected factor</small></dd></div>
+  <div><dt>Family pension</dt><dd>30%<small>Of last drawn basic pay</small></dd></div>
+</dl>
+
+<section id="calculator">
+  <h2>Calculate your revised pension</h2>
+  <p class="sectionsub">Enter your current <strong>basic pension</strong> — the figure before Dearness Relief is added.</p>
+
+  <div class="calc">
+    <div class="grid">
+      <div class="field">
+        <label for="pBasic">Current basic pension <span class="hint">Before DR. Minimum is ₹9,000.</span></label>
+        <input type="number" id="pBasic" value="25000" min="9000" step="100" inputmode="numeric">
+      </div>
+      <div class="field">
+        <label for="pImpl">Revised pension actually starts <span class="hint">Sets how many months of arrears accrue</span></label>
+        <select id="pImpl">
+          <option value="2027-07">July 2027 — 18 months</option>
+          <option value="2027-11" selected>November 2027 — 22 months</option>
+          <option value="2028-01">January 2028 — 24 months</option>
+          <option value="2028-04">April 2028 — 27 months</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="slider-box">
+      <div class="slider-head">
+        <label for="pFF"><strong>Fitment factor</strong></label>
+        <span class="ff" id="pFFVal">1.83</span>
+      </div>
+      <input type="range" id="pFF" min="1.60" max="3.83" step="0.01" value="1.83">
+      <div class="ticks"><span>1.60</span><span>2.00</span><span>2.57</span><span>3.20</span><span>3.83</span></div>
+      <div class="chips" id="chips"></div>
+      <p class="sectionsub" id="pNote" style="margin:12px 0 0;font-size:14px"></p>
+    </div>
+
+    <div class="results" aria-live="polite">
+      <div class="headline">
+        <span class="lbl">Revised basic pension</span>
+        <span class="val" id="p_new">—</span>
+        <span class="delta" id="p_delta"></span>
+      </div>
+
+      <table class="out">
+        <tbody>
+          <tr class="grp"><td colspan="2">Today</td></tr>
+          <tr><td>Basic pension</td><td id="p_cb">—</td></tr>
+          <tr><td>Dearness Relief (63%)</td><td id="p_cdr">—</td></tr>
+          <tr class="tot"><td>Total pension</td><td id="p_ctot">—</td></tr>
+
+          <tr class="grp"><td colspan="2">After revision</td></tr>
+          <tr><td>Basic pension</td><td id="p_nb">—</td></tr>
+          <tr class="muted"><td>Dearness Relief (resets to 0%)</td><td>₹0</td></tr>
+          <tr class="tot"><td>Total pension</td><td id="p_ntot">—</td></tr>
+        </tbody>
+      </table>
+
+      <div class="arrears">
+        <div><strong>Arrears</strong><div class="note" id="p_arrNote"></div></div>
+        <div class="big" id="p_arr">—</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <h2>Why pension is the clearest case of all</h2>
+
+  <p>For a serving employee, a pay revision changes several moving parts at once — basic pay, HRA, transport allowance, each behaving differently. For a pensioner there are only two numbers: basic pension, and Dearness Relief on top of it.</p>
+
+  <div class="formula">
+    today &nbsp;&nbsp;&nbsp;= basic pension × 1.63&nbsp;&nbsp;(basic + 63% DR)<br>
+    revised = basic pension × fitment factor&nbsp;&nbsp;(DR resets to 0)
+  </div>
+
+  <p>So the entire question is whether the fitment factor is bigger than <strong>1.63</strong>. Anything below that and a pensioner would receive <em>less</em> than today. At a factor of 1.83, total pension rises by about <strong>12%</strong> — not 83%.</p>
+
+  <div class="callout good">
+    <p><strong>This is why the pension coverage is so misleading.</strong> You will see headlines promising a "67% pension hike" or modelling factors of 2.5, 3.0 and 3.5. Divide any of those by 1.63 to see what a pensioner would actually receive. A factor of 3.0 would mean an 84% real rise in pension — more than double what the most generous commission in Indian history delivered.</p>
+  </div>
+
+  <h3>The reference date still applies</h3>
+  <p>The commission's arithmetic is set against DA on <strong>1 January 2026</strong>, when it stood at 60% — so 1.60 is the absorption base used throughout this site. DR has since risen to 63%, which is why your <em>current</em> total is 1.63× your basic. Both figures are shown above so you can see the difference rather than having one quietly substituted for the other.</p>
+</section>
+
+<section id="rules">
+  <h2>How pension is fixed</h2>
+
+  <h3>Ordinary pension</h3>
+  <p>Pension is <strong>50% of last drawn basic pay</strong>, or 50% of the average emoluments of the last ten months, whichever is more favourable. A full pension requires at least 20 years of qualifying service.</p>
+
+  <h3>Family pension</h3>
+  <p>Family pension is <strong>30% of last drawn basic pay</strong>, subject to the same ₹9,000 minimum. An enhanced rate of 50% applies for the first ten years after death in service, or seven years after retirement, whichever period is shorter.</p>
+
+  <h3>The minimum</h3>
+  <p>The 7th CPC minimum basic pension is <strong>₹9,000</strong>, which is ₹14,670 once 63% DR is added. The 8th CPC will re-fix this minimum. At a factor of 1.83 it would become roughly ₹16,500 — the figure shown in the panel above, which updates as you move the slider.</p>
+
+  <div class="callout">
+    <p><strong>What this calculator does not model.</strong> Commutation — exchanging part of your pension for a lump sum — reduces the monthly figure until restoration after fifteen years. Additional quantum of pension applies from age 80 and rises in steps thereafter. Neither is included above.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>Frequently asked questions</h2>
+
+  <details><summary>How much will my pension increase under the 8th Pay Commission?</summary>
+  <div class="body"><p>At the most widely projected fitment factor of 1.83, total pension rises by roughly 12% over what you receive today, because your current total already includes 63% Dearness Relief. Basic pension alone rises about 83%, but that figure is misleading on its own — DR resets to zero at the same moment. Use the calculator above for your own figure.</p></div></details>
+
+  <details><summary>Is the same fitment factor applied to pension?</summary>
+  <div class="body"><p>Yes. Every pay commission so far has applied the same fitment factor to basic pension as to basic pay. The 7th CPC applied 2.57 to both. There is no indication the 8th CPC will treat them differently.</p></div></details>
+
+  <details><summary>What happens to Dearness Relief?</summary>
+  <div class="body"><p>It is merged into the revised basic pension and reset to zero, exactly as DA is for serving employees. It then begins accumulating again from the next revision cycle, calculated on your new, higher basic pension.</p></div></details>
+
+  <details><summary>Will pensioners get arrears?</summary>
+  <div class="body"><p>Yes, on the same basis as serving employees. If pension is revised retrospectively from the 1 January 2026 reference date, the difference for every month until implementation is payable as arrears. The calculator above shows the total for your own pension.</p></div></details>
+
+  <details><summary>What will the minimum pension become?</summary>
+  <div class="body"><p>The 7th CPC minimum of ₹9,000 would become about ₹16,500 at a 1.83 factor, or ₹18,000 at 2.00. The widely circulated 2.86 would give ₹25,800, but that implies a real increase far outside any precedent. Nothing has been announced.</p></div></details>
+
+  <details><summary>Does this apply to family pensioners?</summary>
+  <div class="body"><p>Yes. Family pension is revised by the same fitment factor applied to the existing family pension. Enter your current basic family pension in the calculator above and the figures apply directly.</p></div></details>
+</section>
+
+<div class="related">
+  <a href="/"><b>Salary calculator</b><span>For serving employees, with HRA and transport allowance.</span></a>
+  <a href="/8th-pay-commission-fitment-factor"><b>Fitment factor explained</b><span>Why 1.83 is realistic and 2.86 is not.</span></a>
+  <a href="/8th-pay-commission-arrears"><b>Arrears calculator</b><span>The back-pay from January 2026.</span></a>
+  <a href="/hi/pension" lang="hi"><b>हिन्दी में पढ़ें</b><span>पेंशन कैलकुलेटर हिन्दी में।</span></a>
+</div>
+
+</div>
+<footer class="sitefoot">
+  <div class="wrap">
+    <div class="footcols">
+      <div>
+        <h4>8th Pay Commission Calculator</h4>
+        <p>An independent estimator for Central Government employees and pensioners. We show the real increase after DA absorption, not just the headline multiple.</p>
+        <p class="helpline">Current DA 63% · HRA 30/20/10<br>Reviewed 5 December 2026</p>
+      </div>
+      <div><h4>Calculators &amp; guides</h4><ul><li><a href="/">Salary calculator</a></li><li><a href="/8th-pay-commission-fitment-factor">Fitment factor</a></li><li><a href="/8th-pay-commission-salary-hike">Salary hike</a></li><li><a href="/8th-pay-commission-arrears">Arrears</a></li><li><a href="/8th-pay-commission-pension">Pension calculator</a></li><li><a href="/8th-pay-commission-pay-matrix">Pay matrix</a></li><li><a href="/8th-pay-commission-da-merger">DA merger</a></li><li><a href="/pay-commission-history">Pay commission history</a></li></ul></div>
+      <div><h4>Official portals</h4><ul><li><a href="https://8cpc.gov.in" rel="external noopener" target="_blank">8th Central Pay Commission</a></li><li><a href="https://doe.gov.in" rel="external noopener" target="_blank">Department of Expenditure</a></li><li><a href="https://finmin.gov.in" rel="external noopener" target="_blank">Ministry of Finance</a></li><li><a href="https://egazette.gov.in" rel="external noopener" target="_blank">Gazette of India</a></li><li><a href="https://pib.gov.in" rel="external noopener" target="_blank">Press Information Bureau</a></li><li><a href="https://dopt.gov.in" rel="external noopener" target="_blank">Personnel &amp; Training</a></li><li><a href="https://pensionersportal.gov.in" rel="external noopener" target="_blank">Pensioners' Portal</a></li></ul></div>
+      <div><h4>About this site</h4><ul><li><a href="/about">About &amp; methodology</a></li><li><a href="/disclaimer">Disclaimer</a></li><li><a href="/privacy-policy">Privacy policy</a></li><li><a href="/sitemap.xml">XML sitemap</a></li><li><a href="/hi/" lang="hi">हिन्दी में देखें</a></li></ul></div>
+    </div>
+    <div class="disclaimer"><b>Disclaimer.</b> This is an independent, unofficial estimator with no connection to the Government of India, the Ministry of Finance or the 8th Central Pay Commission. The commission has not announced a fitment factor, pay matrix, allowance structure or implementation date. Every figure here is a projection based on scenarios under public discussion, and must not be relied upon for financial decisions. For authoritative information refer only to the commission's own site, <a href="https://8cpc.gov.in" rel="external noopener" target="_blank">8cpc.gov.in</a>, and to official gazette notifications.</div>
+    <div class="colophon"><span>© 2026 8th Pay Commission Calculator</span><span>Reviewed 5 December 2026</span></div>
+  </div>
+</footer>
+
+<script src="/calc.js"></script>
+<script src="/page.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Cloudflare Pages direct upload stores .css/.js as application/octet-stream,
+# which nosniff then refuses to execute. Every static asset needs its type
+# declared explicitly here or the site renders unstyled with a dead calculator.
+/s.css
+  Content-Type: text/css; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/calc.js
+  Content-Type: application/javascript; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/page.js
+  Content-Type: application/javascript; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+
+# IndexNow verification key. Must be served as text/plain or Bing rejects it.
+/895bc9ef2bf5f23097a1fe84a9dcb135.txt
+  Content-Type: text/plain; charset=utf-8

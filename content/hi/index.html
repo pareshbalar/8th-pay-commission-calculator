@@ -1,0 +1,162 @@
+<div class="pagehead">
+  <p class="eyebrow">केंद्रीय कर्मचारी · 8वां वेतन आयोग</p>
+  <h1>8वें वेतन आयोग में आपका वेतन वास्तव में कितना होगा</h1>
+  <p class="standfirst">ज्यादातर कैलकुलेटर आपके मूल वेतन को 2.86 से गुणा करके ऐसा आंकड़ा दिखाते हैं जो कभी नहीं आएगा। <b>फिटमेंट फैक्टर का बड़ा हिस्सा वह महंगाई भत्ता है जो आपको पहले से मिल रहा है।</b> यह कैलकुलेटर दोनों को अलग करके दिखाता है।</p>
+</div>
+
+<div class="absorb" id="absorbBox"></div>
+
+<dl class="stats">
+  <div><dt>संदर्भ तिथि पर DA</dt><dd>60%<small>1 जनवरी 2026</small></dd></div>
+  <div><dt>इतना सिर्फ समायोजन है</dt><dd>1.60<small>कोई बढ़ोतरी नहीं</small></dd></div>
+  <div class="ok"><dt>7वें आयोग की असली बढ़ोतरी</dt><dd>+14.2%<small>2.57 फैक्टर से</small></dd></div>
+  <div><dt>वर्तमान DA</dt><dd>63%<small>1 जुलाई 2026 से</small></dd></div>
+</dl>
+
+<section id="calculator">
+  <h2>अपना संशोधित वेतन जानें</h2>
+  <p class="sectionsub">अपना लेवल और मूल वेतन चुनें, फिर फिटमेंट फैक्टर को आगे-पीछे करके देखें कि हर परिदृश्य में कितना मिलेगा।</p>
+
+  <div class="calc">
+    <div class="grid">
+      <div class="field">
+        <label for="level">वेतन लेवल</label>
+        <select id="level"></select>
+      </div>
+      <div class="field">
+        <label for="basic">वर्तमान मूल वेतन</label>
+        <select id="basic"></select>
+      </div>
+      <div class="field">
+        <label for="city">शहर श्रेणी <span class="hint">इससे आपका HRA तय होता है</span></label>
+        <select id="city">
+          <option value="30">X — महानगर (30% HRA)</option>
+          <option value="20" selected>Y — टियर 2 (20% HRA)</option>
+          <option value="10">Z — अन्य (10% HRA)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="impl">लागू होने का महीना <span class="hint">इससे एरियर के महीने तय होते हैं</span></label>
+        <select id="impl">
+          <option value="2027-07">जुलाई 2027</option>
+          <option value="2027-11" selected>नवंबर 2027</option>
+          <option value="2028-01">जनवरी 2028</option>
+          <option value="2028-04">अप्रैल 2028</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="slider-box">
+      <div class="slider-head">
+        <label for="ff"><strong>फिटमेंट फैक्टर</strong></label>
+        <span class="ff" id="ffVal">1.83</span>
+      </div>
+      <input type="range" id="ff" min="1.60" max="3.83" step="0.01" value="1.83">
+      <div class="ticks"><span>1.60</span><span>2.00</span><span>2.57</span><span>3.20</span><span>3.83</span></div>
+      <div class="chips" id="chips"></div>
+      <p class="sectionsub" id="ffNote" style="margin:12px 0 0;font-size:14px"></p>
+    </div>
+
+    <div class="results" aria-live="polite">
+      <div class="headline">
+        <span class="lbl">संशोधित मूल वेतन</span>
+        <span class="val" id="newBasic">—</span>
+        <span class="delta" id="basicDelta"></span>
+      </div>
+
+      <table class="out">
+        <tbody>
+          <tr class="grp"><td colspan="2">आज</td></tr>
+          <tr><td>मूल वेतन</td><td id="o_cb">—</td></tr>
+          <tr><td>महंगाई भत्ता (63%)</td><td id="o_cda">—</td></tr>
+          <tr><td>मकान किराया भत्ता</td><td id="o_chra">—</td></tr>
+          <tr><td>परिवहन भत्ता (DA सहित)</td><td id="o_cta">—</td></tr>
+          <tr class="tot"><td>कुल सकल वेतन</td><td id="o_cgross">—</td></tr>
+
+          <tr class="grp"><td colspan="2">संशोधन के बाद</td></tr>
+          <tr><td>मूल वेतन</td><td id="o_nb">—</td></tr>
+          <tr class="muted"><td>महंगाई भत्ता (शून्य हो जाएगा)</td><td>₹0</td></tr>
+          <tr><td>मकान किराया भत्ता</td><td id="o_nhra">—</td></tr>
+          <tr><td>परिवहन भत्ता</td><td id="o_nta">—</td></tr>
+          <tr class="tot"><td>कुल सकल वेतन</td><td id="o_ngross">—</td></tr>
+        </tbody>
+      </table>
+
+      <div class="arrears">
+        <div><strong>एरियर (बकाया)</strong><div class="note" id="arrMonths"></div></div>
+        <div class="big" id="o_arr">—</div>
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="shareBtn" type="button">ये आंकड़े कॉपी करें</button>
+        <button class="btn" id="resetBtn" type="button">रीसेट</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <h2>2.86 फिटमेंट फैक्टर लगभग निश्चित रूप से नहीं आएगा</h2>
+  <p class="sectionsub">पूरी 8वें वेतन आयोग चर्चा में यही बात सबसे ज्यादा गलत समझी जाती है।</p>
+
+  <p>फिटमेंट फैक्टर कोई वेतन वृद्धि नहीं है। इसका बड़ा हिस्सा सिर्फ हिसाब-किताब है — यह उस महंगाई भत्ते को आपके मूल वेतन में मिला देता है जो आपको <em>पहले से ही मिल रहा है</em>, और उसके बाद DA फिर से शून्य से शुरू होता है। उस समायोजन से ऊपर का हिस्सा ही असली बढ़ोतरी है।</p>
+
+  <p>7वें वेतन आयोग ने यही किया था। उसके 2.57 फैक्टर में से <strong>2.25 सिर्फ 125% DA को मिलाने में चला गया</strong>, जो 1 जनवरी 2016 को चल रहा था। असली बढ़ोतरी बची सिर्फ <strong>14.2%</strong>।</p>
+
+  <div class="formula">
+    असली बढ़ोतरी = फिटमेंट फैक्टर ÷ (1 + संदर्भ तिथि पर DA) − 1<br><br>
+    7वां आयोग = 2.57 ÷ 2.25 − 1 = <em>+14.2%</em><br>
+    8वां आयोग = &nbsp;?&nbsp; ÷ 1.60 − 1 = <em>?</em>
+  </div>
+
+  <p>8वें वेतन आयोग की संदर्भ तिथि 1 जनवरी 2026 को DA <strong>60%</strong> था, 125% नहीं। यानी इस बार सिर्फ <strong>1.60</strong> का समायोजन करना है — पिछली बार से आधे से भी कम। इससे पूरा गणित बदल जाता है।</p>
+
+  <div class="callout good">
+    <p><strong>आज 1.83 का फैक्टर वही 14% असली बढ़ोतरी देता है जो 2016 में 2.57 ने दी थी।</strong> इसीलिए JPMorgan का अनुमान 1.83 पर है और गंभीर अनुमान 1.83 से 2.00 के बीच हैं। 2.00 का फैक्टर तो 25% असली बढ़ोतरी होगी — 7वें वेतन आयोग से काफी बेहतर।</p>
+  </div>
+
+  <div class="callout">
+    <p>वहीं सुर्खियों में छाए आंकड़े — 2.57, 2.86, 3.83 — का मतलब होगा लगभग <strong>61%, 79% और 139%</strong> की असली बढ़ोतरी। भारत के किसी भी वेतन आयोग ने इसके आसपास भी कुछ नहीं दिया है।</p>
+  </div>
+
+  <p><strong>व्यावहारिक बात:</strong> उम्मीद से कम आंकड़ा आना बुरी खबर नहीं है। किसी भी घोषित फैक्टर को 1.60 से भाग दें — 2.57 से तुलना न करें।</p>
+</section>
+
+<section id="scenarios">
+  <h2>हर परिदृश्य और उसका असली मूल्य</h2>
+  <p class="sectionsub">₹18,000 न्यूनतम मूल वेतन पर लागू। तीसरा कॉलम वही है जो लगभग हर दूसरी वेबसाइट छोड़ देती है।</p>
+  <div class="tablewrap">
+    <div class="scroller">
+      <table class="data">
+        <thead><tr><th>फैक्टर</th><th>न्यूनतम मूल वेतन</th><th>असली बढ़ोतरी</th><th>आकलन</th><th>यह आंकड़ा कहां से</th></tr></thead>
+        <tbody id="scenTable"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>अक्सर पूछे जाने वाले सवाल</h2>
+
+  <details><summary>8वां वेतन आयोग कब लागू होगा?</summary>
+  <div class="body"><p>कोई आधिकारिक तारीख घोषित नहीं हुई है। आयोग नवंबर 2025 में राजपत्र अधिसूचना से गठित हुआ था और उसे रिपोर्ट देने के लिए लगभग 18 महीने मिले हैं, यानी रिपोर्ट 2027 के मध्य तक आने की संभावना है। सरकार की मंजूरी के बाद लागू होगा — संभवतः 2027 में — और वेतन 1 जनवरी 2026 की संदर्भ तिथि से पिछली तारीख से संशोधित होगा, जिसका अंतर एरियर के रूप में मिलेगा।</p></div></details>
+
+  <details><summary>फिटमेंट फैक्टर क्या है और क्या तय हो गया है?</summary>
+  <div class="body"><p>फिटमेंट फैक्टर वह गुणांक है जिससे आपके मौजूदा मूल वेतन को गुणा करके नया मूल वेतन निकाला जाता है। यह अभी तय नहीं हुआ है। 7वें वेतन आयोग ने 2.57 इस्तेमाल किया, लेकिन उसका ज्यादातर हिस्सा उस समय चल रहे 125% DA को मिलाने में गया — असली बढ़ोतरी 14.2% थी। चूंकि 8वें आयोग की संदर्भ तिथि पर DA सिर्फ 60% था, इसलिए अब बहुत कम फैक्टर से वही लाभ मिल जाएगा। JPMorgan का अनुमान 1.83 है।</p></div></details>
+
+  <details><summary>क्या 2.86 फिटमेंट फैक्टर संभव है?</summary>
+  <div class="body"><p>लगभग निश्चित रूप से नहीं। मौजूदा 60% DA को समायोजित करने के लिए सिर्फ 1.60 चाहिए, इसलिए 2.86 का मतलब होगा लगभग 79% असली बढ़ोतरी — भारत के इतिहास में किसी भी वेतन आयोग से कई गुना ज्यादा। 2.86 का आंकड़ा मीडिया में खूब चलता है पर उसका कोई आधिकारिक आधार नहीं है।</p></div></details>
+
+  <details><summary>मेरा वेतन पूरे फिटमेंट फैक्टर के बराबर क्यों नहीं बढ़ता?</summary>
+  <div class="body"><p>क्योंकि आपका महंगाई भत्ता नए मूल वेतन में मिला दिया जाता है और फिर शून्य कर दिया जाता है। अभी आपको मूल वेतन के ऊपर 63% DA मिलता है। संशोधन के बाद मूल वेतन ज्यादा होगा लेकिन DA बिल्कुल नहीं, इसलिए सकल वेतन में बढ़ोतरी फिटमेंट फैक्टर से काफी कम दिखती है।</p></div></details>
+
+  <details><summary>क्या यह पेंशनभोगियों पर भी लागू है?</summary>
+  <div class="body"><p>पेंशन भी उसी फिटमेंट फैक्टर से संशोधित होती है जो मूल पेंशन पर लगाया जाता है, इसलिए ऊपर दिया गया संशोधित मूल वेतन का आंकड़ा आपकी संशोधित मूल पेंशन का अच्छा अनुमान है। भत्ते — HRA और परिवहन भत्ता — पेंशन पर लागू नहीं होते।</p></div></details>
+</section>
+
+<div class="related">
+  <a href="/hi/fitment-factor"><b>फिटमेंट फैक्टर</b><span>2.86 क्यों नहीं आएगा, और हर परिदृश्य का असली मतलब।</span></a>
+  <a href="/hi/arrears"><b>एरियर कैलकुलेटर</b><span>जनवरी 2026 से कितना बकाया बनेगा।</span></a>
+  <a href="/hi/pay-matrix"><b>वेतन मैट्रिक्स</b><span>सभी 19 लेवल का संभावित वेतन।</span></a>
+  <a href="/" lang="en"><b>Read in English</b><span>The full English version of this calculator.</span></a>
+</div>

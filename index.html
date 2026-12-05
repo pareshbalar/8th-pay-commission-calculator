@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="dd7LBMSSNkDn6VwpKtwBdqEtPwZ8GqEfHsp0XcoKDco">
+<title>8th Pay Commission Salary Calculator 2026 — New Basic, Gross &amp; Arrears</title>
+<meta name="description" content="Calculate your revised 8th Pay Commission salary at any fitment factor. Shows the real increase after DA absorption — the figure other calculators leave out. Updated with JPMorgan's 1.83 projection.">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<link rel="canonical" href="https://8thpay.pages.dev/">
+<link rel="alternate" hreflang="en" href="https://8thpay.pages.dev/">
+<link rel="alternate" hreflang="hi" href="https://8thpay.pages.dev/hi/">
+<link rel="alternate" hreflang="x-default" href="https://8thpay.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="8th Pay Commission Salary Calculator 2026">
+<meta property="og:description" content="Calculate your revised 8th Pay Commission salary at any fitment factor. Shows the real increase after DA absorption — the figure other calculators leave out. Updated with JPMorgan's 1.83 projection.">
+<meta property="og:url" content="https://8thpay.pages.dev/">
+<meta property="og:locale" content="en_IN">
+<link rel="stylesheet" href="/s.css">
+</head>
+<body>
+<div class="utility">
+  <div class="wrap">
+    <span class="indep">Independent informational site. Not affiliated with the Government of India.</span>
+    <nav class="langs" aria-label="Language"><a href="/" aria-current="true" lang="en">English</a><a href="/hi/" lang="hi">हिन्दी</a></nav>
+  </div>
+</div>
+
+<div class="masthead">
+  <div class="wrap">
+    <a class="wordmark" href="/">
+      <span class="mark" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+      <span><b>8th Pay Commission Calculator</b><span>Revised pay, arrears and the real increase</span></span>
+    </a>
+    <a class="official" href="https://8cpc.gov.in" rel="external noopener" target="_blank">8th Central Pay Commission</a>
+  </div>
+</div>
+
+<nav class="sitenav" aria-label="Sections"><div class="wrap"><a href="/" aria-current="page">Calculator</a><a href="/8th-pay-commission-fitment-factor">Fitment factor</a><a href="/8th-pay-commission-salary-hike">Salary hike</a><a href="/8th-pay-commission-arrears">Arrears</a><a href="/8th-pay-commission-pension">Pension</a><a href="/8th-pay-commission-pay-matrix">Pay matrix</a><a href="/8th-pay-commission-da-merger">DA merger</a><a href="/pay-commission-history">History</a><a href="/about">About</a></div></nav>
+
+<div class="ticker">
+  <div class="wrap">
+    <b>Latest</b>
+    <span>JPMorgan projects a fitment factor of <strong>1.83</strong>, derived as (1 + 0.60) × 1.14 — the same real increase the 7th CPC delivered. No official figure has been announced. <time datetime="2026-12-05">5 December 2026</time></span>
+  </div>
+</div>
+
+<div class="wrap">
+<div class="pagehead">
+  <p class="eyebrow">Central Government employees · 8th CPC</p>
+  <h1>What your salary actually becomes under the 8th Pay Commission</h1>
+  <p class="standfirst">Most calculators multiply your basic pay by 2.86 and show you a number that will not happen. <b>A fitment factor is mostly dearness allowance you are already being paid.</b> This one separates the two.</p>
+</div>
+
+<!-- THE SIGNATURE: live absorption bar, driven by the slider below -->
+<div class="absorb" id="absorbBox"></div>
+
+<dl class="stats">
+  <div><dt>DA on reference date</dt><dd>60%<small>1 January 2026</small></dd></div>
+  <div><dt>Absorbed by a factor of</dt><dd>1.60<small>Merely neutral — no raise</small></dd></div>
+  <div class="ok"><dt>7th CPC real increase</dt><dd>+14.2%<small>From a 2.57 factor</small></dd></div>
+  <div><dt>Current DA</dt><dd>63%<small>w.e.f. 1 July 2026</small></dd></div>
+</dl>
+
+<section id="calculator">
+  <h2>Calculate your revised pay</h2>
+  <p class="sectionsub">Pick your level and basic pay, then move the fitment factor to see what each scenario is worth.</p>
+
+  <div class="calc">
+    <div class="grid">
+      <div class="field">
+        <label for="level">Pay level</label>
+        <select id="level"></select>
+      </div>
+      <div class="field">
+        <label for="basic">Current basic pay</label>
+        <select id="basic"></select>
+      </div>
+      <div class="field">
+        <label for="city">City class <span class="hint">Determines your HRA rate</span></label>
+        <select id="city">
+          <option value="30">X — metro (30% HRA)</option>
+          <option value="20" selected>Y — tier 2 (20% HRA)</option>
+          <option value="10">Z — other (10% HRA)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="impl">Implementation month <span class="hint">Sets how many months of arrears accrue</span></label>
+        <select id="impl">
+          <option value="2027-07">July 2027</option>
+          <option value="2027-11" selected>November 2027</option>
+          <option value="2028-01">January 2028</option>
+          <option value="2028-04">April 2028</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="slider-box">
+      <div class="slider-head">
+        <label for="ff"><strong>Fitment factor</strong></label>
+        <span class="ff" id="ffVal">1.83</span>
+      </div>
+      <input type="range" id="ff" min="1.60" max="3.83" step="0.01" value="1.83" aria-describedby="ffNote">
+      <div class="ticks"><span>1.60</span><span>2.00</span><span>2.57</span><span>3.20</span><span>3.83</span></div>
+      <div class="chips" id="chips"></div>
+      <p class="sectionsub" id="ffNote" style="margin:12px 0 0;font-size:14px"></p>
+    </div>
+
+    <div class="results" aria-live="polite">
+      <div class="headline">
+        <span class="lbl">Revised basic pay</span>
+        <span class="val" id="newBasic">—</span>
+        <span class="delta" id="basicDelta"></span>
+      </div>
+
+      <table class="out">
+        <tbody>
+          <tr class="grp"><td colspan="2">Today</td></tr>
+          <tr><td>Basic pay</td><td id="o_cb">—</td></tr>
+          <tr><td>Dearness allowance (63%)</td><td id="o_cda">—</td></tr>
+          <tr><td>House rent allowance</td><td id="o_chra">—</td></tr>
+          <tr><td>Transport allowance (incl. DA)</td><td id="o_cta">—</td></tr>
+          <tr class="tot"><td>Gross</td><td id="o_cgross">—</td></tr>
+
+          <tr class="grp"><td colspan="2">After revision</td></tr>
+          <tr><td>Basic pay</td><td id="o_nb">—</td></tr>
+          <tr class="muted"><td>Dearness allowance (resets to 0%)</td><td>₹0</td></tr>
+          <tr><td>House rent allowance</td><td id="o_nhra">—</td></tr>
+          <tr><td>Transport allowance</td><td id="o_nta">—</td></tr>
+          <tr class="tot"><td>Gross</td><td id="o_ngross">—</td></tr>
+        </tbody>
+      </table>
+
+      <div class="arrears">
+        <div>
+          <strong>Arrears</strong>
+          <div class="note" id="arrMonths"></div>
+        </div>
+        <div class="big" id="o_arr">—</div>
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="shareBtn" type="button">Copy these figures</button>
+        <button class="btn" id="resetBtn" type="button">Reset</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why-lower">
+  <h2>Why 2.86 is almost certainly not coming</h2>
+  <p class="sectionsub">The most misunderstood point in the entire 8th CPC discussion.</p>
+
+  <p>A fitment factor is not a pay rise. Most of it is bookkeeping — it absorbs the dearness allowance you are <em>already being paid</em> into your basic pay, after which DA restarts at zero. Only the portion above that absorption is a real increase.</p>
+
+  <p>The 7th CPC made this explicit. Of its 2.57 factor, <strong>2.25 merely merged the 125% DA</strong> running on 1 January 2016. The genuine increase was the remainder: <strong>14.2%</strong>.</p>
+
+  <div class="formula">
+    real increase = fitment factor ÷ (1 + DA at reference date) − 1<br><br>
+    7th CPC &nbsp;= 2.57 ÷ 2.25 − 1 = <em>+14.2%</em><br>
+    8th CPC &nbsp;= &nbsp;&nbsp;?&nbsp;&nbsp; ÷ 1.60 − 1 = <em>?</em>
+  </div>
+
+  <p>DA on the 8th CPC's reference date of 1 January 2026 was <strong>60%</strong>, not 125%. Only <strong>1.60</strong> needs to be absorbed this time — far less than last time. That changes everything.</p>
+
+  <div class="callout good">
+    <p><strong>1.83 today delivers the same real 14% increase that 2.57 delivered in 2016.</strong> This is precisely why JPMorgan's projection sits at 1.83 and why serious estimates cluster between 1.83 and 2.00. A factor of 2.00 would already be a 25% real increase — substantially better than the 7th CPC.</p>
+  </div>
+
+  <div class="callout">
+    <p>Meanwhile the figures dominating headlines — 2.57, 2.86, 3.83 — imply real increases of roughly <strong>61%, 79% and 139%</strong>. No Indian pay commission has ever come close. They circulate because they are carried over from an era when DA was twice as high, or because they are opening positions in a negotiation.</p>
+  </div>
+
+  <p><strong>The practical takeaway:</strong> a lower headline number than you hoped for is not bad news. Judge any announced factor by dividing it by 1.60 — not by comparing it to 2.57.</p>
+</section>
+
+<section id="scenarios">
+  <h2>Every scenario, and what it is really worth</h2>
+  <p class="sectionsub">Applied to the ₹18,000 minimum basic pay. The third column is the one almost every other calculator omits.</p>
+  <div class="tablewrap">
+    <div class="scroller">
+      <table class="data">
+        <thead><tr><th>Factor</th><th>Minimum basic becomes</th><th>Real increase</th><th>Assessment</th><th>Where it comes from</th></tr></thead>
+        <tbody id="scenTable"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="history">
+  <h2>Every Central Pay Commission since 1946</h2>
+  <p class="sectionsub">The full record — and the reason the precedent argument holds. Search by commission, year or amount.</p>
+
+  <div class="tablewrap">
+    <div class="filterbar">
+      <input type="search" id="histFilter" placeholder="Search — try 7th, 2016, or 18000" aria-label="Filter pay commission history">
+      <span class="count" id="histCount"></span>
+    </div>
+    <div class="scroller">
+      <table class="data wide" id="histTable">
+        <thead>
+          <tr>
+            <th>Commission</th><th>Effective from</th><th>DA absorbed</th>
+            <th>Fitment</th><th>Real increase</th><th>Minimum pay</th><th>What it changed</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="empty" id="histEmpty" hidden>No commission matches that search.</p>
+  </div>
+  <p style="margin-top:14px;font-size:14.5px;color:var(--ink-3)">Where a column reads “—”, the pay structure of that era had no single fitment factor. We leave it blank rather than invent one.</p>
+</section>
+
+<section id="official">
+  <h2>Official sources</h2>
+  <p class="sectionsub">Everything on this site is an estimate. These are the authorities that will publish the actual figures.</p>
+  <div class="cardgrid">
+    <a class="card" href="https://8cpc.gov.in" rel="external noopener" target="_blank">
+      <span class="ico" aria-hidden="true">★</span>
+      <b>8th Central Pay Commission <em>— the commission itself</em></b>
+      <p>The commission's own website. Its report, when submitted, will supersede every projection on this page.</p>
+      <span class="go">8cpc.gov.in ↗</span>
+    </a>
+    <a class="card" href="https://doe.gov.in" rel="external noopener" target="_blank">
+      <span class="ico" aria-hidden="true">₹</span>
+      <b>Department of Expenditure <em>— Ministry of Finance</em></b>
+      <p>The department that issues pay revision orders and the resolution accepting a commission's report.</p>
+      <span class="go">doe.gov.in ↗</span>
+    </a>
+    <a class="card" href="https://egazette.gov.in" rel="external noopener" target="_blank">
+      <span class="ico" aria-hidden="true">§</span>
+      <b>The Gazette of India</b>
+      <p>Where the 8th CPC's constitution and its eventual pay rules are formally notified.</p>
+      <span class="go">egazette.gov.in ↗</span>
+    </a>
+    <a class="card" href="https://pib.gov.in" rel="external noopener" target="_blank">
+      <span class="ico" aria-hidden="true">◉</span>
+      <b>Press Information Bureau</b>
+      <p>Cabinet decisions on DA revisions and pay commission acceptance are announced here first.</p>
+      <span class="go">pib.gov.in ↗</span>
+    </a>
+    <a class="card" href="https://dopt.gov.in" rel="external noopener" target="_blank">
+      <span class="ico" aria-hidden="true">◫</span>
+      <b>Dept. of Personnel &amp; Training</b>
+      <p>Service conditions, allowances and the rules that sit alongside the pay matrix.</p>
+      <span class="go">dopt.gov.in ↗</span>
+    </a>
+    <a class="card" href="https://pensionersportal.gov.in" rel="external noopener" target="_blank">
+      <span class="ico" aria-hidden="true">◐</span>
+      <b>Pensioners' Portal</b>
+      <p>How a revised fitment factor is applied to existing basic pension.</p>
+      <span class="go">pensionersportal.gov.in ↗</span>
+    </a>
+    <a class="card" href="https://www.india.gov.in" rel="external noopener" target="_blank">
+      <span class="ico" aria-hidden="true">⌘</span>
+      <b>National Portal of India</b>
+      <p>Directory of every central ministry and department, with their own notifications.</p>
+      <span class="go">india.gov.in ↗</span>
+    </a>
+  </div>
+</section>
+
+<section id="how">
+  <h2>How this calculator works</h2>
+  <div class="formula">
+    new basic = current basic × fitment factor &nbsp;(rounded up to the next ₹100)<br>
+    new gross = new basic + HRA + transport allowance<br>
+    arrears &nbsp;&nbsp;= (new gross − current gross) × months since Jan 2026
+  </div>
+  <p>HRA is taken at <strong>30% / 20% / 10%</strong> for X, Y and Z class cities — the rates in force since January 2024, when DA crossed 50%. Current DA is <strong>63%</strong>, effective 1 July 2026. Transport allowance uses the 7th CPC slabs by pay level, with DA applied on top for the current-salary figure only, since DA resets to zero on revision.</p>
+
+  <h3>What this cannot tell you</h3>
+  <p>The commission may not apply a single flat factor to every level — the 7th CPC used 2.57 across the board, but earlier commissions varied it. New HRA slabs are typically reset lower at implementation (the 7th CPC started HRA at 24/16/8 before DA pushed it back up), which would reduce the figures above. Treat the output as a well-constructed estimate, not an entitlement.</p>
+</section>
+
+<section id="faq">
+  <h2>Frequently asked questions</h2>
+
+  <details><summary>When will the 8th Pay Commission be implemented?</summary>
+  <div class="body"><p>No implementation date has been officially announced. The commission was constituted by gazette notification in November 2025 and has roughly 18 months to report, pointing to a submission around mid-2027. Implementation would follow government acceptance — most likely during 2027 — with pay revised retrospectively from the 1 January 2026 reference date and the difference paid as arrears.</p></div></details>
+
+  <details><summary>What is the fitment factor, and has it been decided?</summary>
+  <div class="body"><p>The fitment factor is the multiplier applied to your existing basic pay to arrive at your revised basic pay. It has not been decided. The 7th CPC used 2.57, but most of that simply absorbed the 125% DA running at the time — the real increase was 14.2%. Because DA on the 8th CPC reference date was only 60%, a much lower factor now produces the same real benefit. JPMorgan projects 1.83; serious estimates cluster between 1.83 and 2.00. Unions are demanding 3.83.</p></div></details>
+
+  <details><summary>Is a fitment factor of 2.86 realistic?</summary>
+  <div class="body"><p>Almost certainly not. Because only 1.60 needs to be absorbed to neutralise the current 60% DA, a factor of 2.86 would represent a real increase of roughly 79% — several times larger than any pay commission in Indian history has granted. The 2.86 figure circulates widely in the media but has no official standing. Divide any proposed factor by 1.60 to see the real increase it implies.</p></div></details>
+
+  <details><summary>Why does my salary not increase by the full fitment factor?</summary>
+  <div class="body"><p>Because your dearness allowance is merged into the new basic pay and then reset to zero. You currently draw 63% DA on top of your basic. After revision you draw a higher basic but no DA, so the net increase in gross pay is considerably smaller than the fitment multiple suggests.</p></div></details>
+
+  <details><summary>How much will I get in arrears?</summary>
+  <div class="body"><p>Arrears are the monthly difference between your revised pay and your current pay, multiplied by the number of months between the 1 January 2026 reference date and the month implementation actually takes effect. JPMorgan's published assumption is that revised pay starts in November 2027, giving 22 months of arrears. The calculator above lets you vary the implementation date.</p></div></details>
+
+  <details><summary>Does this apply to pensioners?</summary>
+  <div class="body"><p>Pension is revised using the same fitment factor applied to your existing basic pension, so the revised-basic figure above is a reasonable proxy for your revised basic pension. The allowance components — HRA and transport allowance — do not apply.</p></div></details>
+
+  <details><summary>Is the current DA of 63% correct?</summary>
+  <div class="body"><p>Yes. The Union Cabinet approved a 3 percentage point increase in October 2026, taking DA from 60% to 63% with effect from 1 July 2026. The next revision is due from 1 January 2027 and has not yet been announced.</p></div></details>
+</section>
+
+<div class="related">
+  <a href="/8th-pay-commission-fitment-factor"><b>Fitment factor explained</b><span>Why 2.86 is almost certainly not coming, and what each scenario really means.</span></a>
+  <a href="/8th-pay-commission-salary-hike"><b>Salary hike</b><span>What the revision is actually worth per month, in rupees.</span></a>
+  <a href="/8th-pay-commission-pay-matrix"><b>Pay matrix</b><span>Projected cells for all 19 pay levels at any factor.</span></a>
+  <a href="/pay-commission-history"><b>Pay commission history</b><span>Every commission since 1946, with the real increase each delivered.</span></a>
+</div>
+
+</div>
+<footer class="sitefoot">
+  <div class="wrap">
+    <div class="footcols">
+      <div>
+        <h4>8th Pay Commission Calculator</h4>
+        <p>An independent estimator for Central Government employees and pensioners. We show the real increase after DA absorption, not just the headline multiple.</p>
+        <p class="helpline">Current DA 63% · HRA 30/20/10<br>Reviewed 5 December 2026</p>
+      </div>
+      <div><h4>Calculators &amp; guides</h4><ul><li><a href="/">Salary calculator</a></li><li><a href="/8th-pay-commission-fitment-factor">Fitment factor</a></li><li><a href="/8th-pay-commission-salary-hike">Salary hike</a></li><li><a href="/8th-pay-commission-arrears">Arrears</a></li><li><a href="/8th-pay-commission-pension">Pension calculator</a></li><li><a href="/8th-pay-commission-pay-matrix">Pay matrix</a></li><li><a href="/8th-pay-commission-da-merger">DA merger</a></li><li><a href="/pay-commission-history">Pay commission history</a></li></ul></div>
+      <div><h4>Official portals</h4><ul><li><a href="https://8cpc.gov.in" rel="external noopener" target="_blank">8th Central Pay Commission</a></li><li><a href="https://doe.gov.in" rel="external noopener" target="_blank">Department of Expenditure</a></li><li><a href="https://finmin.gov.in" rel="external noopener" target="_blank">Ministry of Finance</a></li><li><a href="https://egazette.gov.in" rel="external noopener" target="_blank">Gazette of India</a></li><li><a href="https://pib.gov.in" rel="external noopener" target="_blank">Press Information Bureau</a></li><li><a href="https://dopt.gov.in" rel="external noopener" target="_blank">Personnel &amp; Training</a></li><li><a href="https://pensionersportal.gov.in" rel="external noopener" target="_blank">Pensioners' Portal</a></li></ul></div>
+      <div><h4>About this site</h4><ul><li><a href="/about">About &amp; methodology</a></li><li><a href="/disclaimer">Disclaimer</a></li><li><a href="/privacy-policy">Privacy policy</a></li><li><a href="/sitemap.xml">XML sitemap</a></li><li><a href="/hi/" lang="hi">हिन्दी में देखें</a></li></ul></div>
+    </div>
+    <div class="disclaimer"><b>Disclaimer.</b> This is an independent, unofficial estimator with no connection to the Government of India, the Ministry of Finance or the 8th Central Pay Commission. The commission has not announced a fitment factor, pay matrix, allowance structure or implementation date. Every figure here is a projection based on scenarios under public discussion, and must not be relied upon for financial decisions. For authoritative information refer only to the commission's own site, <a href="https://8cpc.gov.in" rel="external noopener" target="_blank">8cpc.gov.in</a>, and to official gazette notifications.</div>
+    <div class="colophon"><span>© 2026 8th Pay Commission Calculator</span><span>Reviewed 5 December 2026</span></div>
+  </div>
+</footer>
+
+<script src="/calc.js"></script>
+<script src="/page.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://8thpay.pages.dev/#website",
+ "url":"https://8thpay.pages.dev/",
+ "name":"8th Pay Commission Calculator",
+ "description":"Independent 8th Central Pay Commission salary calculator showing the real increase after DA absorption.",
+ "inLanguage":["en-IN","hi-IN"]},
+{"@type":"Organization","@id":"https://8thpay.pages.dev/#org",
+ "name":"8th Pay Commission Calculator","url":"https://8thpay.pages.dev/",
+ "description":"Independent informational site. Not affiliated with the Government of India."},
+{"@type":"WebApplication","name":"8th Pay Commission Salary Calculator",
+ "url":"https://8thpay.pages.dev/",
+ "applicationCategory":"FinanceApplication","operatingSystem":"Any",
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},
+ "description":"Calculate revised basic pay, gross salary and arrears under the 8th Central Pay Commission at any fitment factor, with the real increase after dearness allowance absorption."},
+{"@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"When will the 8th Pay Commission be implemented?",
+  "acceptedAnswer":{"@type":"Answer","text":"No implementation date has been officially announced. The commission was constituted by gazette notification in November 2025 and has roughly 18 months to report, pointing to a submission around mid-2027. Pay would be revised retrospectively from the 1 January 2026 reference date with the difference paid as arrears."}},
+ {"@type":"Question","name":"What is the fitment factor and has it been decided?",
+  "acceptedAnswer":{"@type":"Answer","text":"The fitment factor is the multiplier applied to existing basic pay to arrive at revised basic pay. It has not been decided. The 7th CPC used 2.57, but most of that absorbed the 125% DA running at the time, making the real increase 14.2%. Because DA on the 8th CPC reference date was only 60%, a much lower factor produces the same real benefit. JPMorgan projects 1.83."}},
+ {"@type":"Question","name":"Is a fitment factor of 2.86 realistic?",
+  "acceptedAnswer":{"@type":"Answer","text":"Almost certainly not. Because only 1.60 needs to be absorbed to neutralise the current 60% DA, a factor of 2.86 would represent a real increase of roughly 79% - several times larger than any pay commission in Indian history has granted. The figure has no official standing."}},
+ {"@type":"Question","name":"How much will I get in arrears?",
+  "acceptedAnswer":{"@type":"Answer","text":"Arrears are the monthly difference between revised and current pay multiplied by the months between the 1 January 2026 reference date and actual implementation. JPMorgan assumes revised pay starts November 2027, giving 22 months of arrears."}},
+ {"@type":"Question","name":"Does this apply to pensioners?",
+  "acceptedAnswer":{"@type":"Answer","text":"Pension is revised using the same fitment factor applied to existing basic pension, so the revised-basic figure is a reasonable proxy for revised basic pension. HRA and transport allowance do not apply."}}
+]}]}
+</script>
+</body>
+</html>

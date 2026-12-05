@@ -1,0 +1,130 @@
+<div class="pagehead">
+  <p class="eyebrow">Central Government employees · 8th CPC</p>
+  <h1>8th Pay Commission salary hike: the rupee figure, not the percentage</h1>
+  <p class="standfirst">Headlines quote percentages on basic pay. Your bank account receives gross pay. <b>Those two numbers are very far apart</b>, because dearness allowance is absorbed and reset to zero on the same day.</p>
+</div>
+
+<div class="absorb" id="absorbBox"></div>
+
+<section id="calculator">
+  <h2>What your hike actually comes to</h2>
+  <p class="sectionsub">Pick your level and move the factor. Watch the gross line, not the basic line.</p>
+
+  <div class="calc">
+    <div class="grid">
+      <div class="field">
+        <label for="level">Pay level</label>
+        <select id="level"></select>
+      </div>
+      <div class="field">
+        <label for="basic">Current basic pay</label>
+        <select id="basic"></select>
+      </div>
+      <div class="field">
+        <label for="city">City class <span class="hint">Determines your HRA rate</span></label>
+        <select id="city">
+          <option value="30">X — metro (30% HRA)</option>
+          <option value="20" selected>Y — tier 2 (20% HRA)</option>
+          <option value="10">Z — other (10% HRA)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="impl">Implementation month <span class="hint">Sets months of arrears</span></label>
+        <select id="impl">
+          <option value="2027-07">July 2027</option>
+          <option value="2027-11" selected>November 2027</option>
+          <option value="2028-01">January 2028</option>
+          <option value="2028-04">April 2028</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="slider-box">
+      <div class="slider-head">
+        <label for="ff"><strong>Fitment factor</strong></label>
+        <span class="ff" id="ffVal">1.83</span>
+      </div>
+      <input type="range" id="ff" min="1.60" max="3.83" step="0.01" value="1.83">
+      <div class="ticks"><span>1.60</span><span>2.00</span><span>2.57</span><span>3.20</span><span>3.83</span></div>
+      <div class="chips" id="chips"></div>
+      <p class="sectionsub" id="ffNote" style="margin:12px 0 0;font-size:14px"></p>
+    </div>
+
+    <div class="results" aria-live="polite">
+      <div class="headline">
+        <span class="lbl">Revised basic pay</span>
+        <span class="val" id="newBasic">—</span>
+        <span class="delta" id="basicDelta"></span>
+      </div>
+
+      <table class="out">
+        <tbody>
+          <tr class="grp"><td colspan="2">Today</td></tr>
+          <tr><td>Basic pay</td><td id="o_cb">—</td></tr>
+          <tr><td>Dearness allowance (63%)</td><td id="o_cda">—</td></tr>
+          <tr><td>House rent allowance</td><td id="o_chra">—</td></tr>
+          <tr><td>Transport allowance (incl. DA)</td><td id="o_cta">—</td></tr>
+          <tr class="tot"><td>Gross</td><td id="o_cgross">—</td></tr>
+
+          <tr class="grp"><td colspan="2">After revision</td></tr>
+          <tr><td>Basic pay</td><td id="o_nb">—</td></tr>
+          <tr class="muted"><td>Dearness allowance (resets to 0%)</td><td>₹0</td></tr>
+          <tr><td>House rent allowance</td><td id="o_nhra">—</td></tr>
+          <tr><td>Transport allowance</td><td id="o_nta">—</td></tr>
+          <tr class="tot"><td>Gross</td><td id="o_ngross">—</td></tr>
+        </tbody>
+      </table>
+
+      <div class="arrears">
+        <div><strong>Arrears</strong><div class="note" id="arrMonths"></div></div>
+        <div class="big" id="o_arr">—</div>
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="shareBtn" type="button">Copy these figures</button>
+        <button class="btn" id="resetBtn" type="button">Reset</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gap">
+  <h2>Why the basic-pay percentage misleads you</h2>
+
+  <p>Move the slider to 1.83 and look at the two percentages. Basic pay rises by roughly <strong>83%</strong>. Gross pay rises by roughly <strong>15%</strong>. Both are correct. Only the second one changes your life.</p>
+
+  <p>The reason is mechanical. Today you receive basic pay plus 63% DA on top. After revision you receive a much larger basic with <strong>no DA at all</strong>, because it has been folded in and the counter restarted at zero. The large-looking jump in basic is mostly that fold.</p>
+
+  <div class="callout">
+    <p>This is the single most common way 8th CPC coverage misleads people: quoting the increase in <em>basic pay</em> while readers hear it as an increase in <em>salary</em>. On a 1.83 factor those are 83% and 15% respectively — a five-fold difference in perceived outcome.</p>
+  </div>
+
+  <h3>Why HRA rises and transport allowance does not</h3>
+  <p>HRA is a percentage of basic pay, so a larger basic produces a larger HRA — this is a genuine secondary gain. Transport allowance is a flat slab amount with DA paid on top of it; when DA resets to zero, the DA component of your transport allowance disappears, so that line actually <strong>falls</strong> at implementation before DA rebuilds over subsequent years.</p>
+
+  <h3>What this cannot tell you</h3>
+  <p>HRA slabs are typically reset downward at implementation. The 7th CPC started HRA at 24/16/8 percent and only restored 30/20/10 once DA crossed 50% again, which took until 2024. If the 8th CPC repeats that, your first-year gross will be lower than the figures above. Treat the output as the optimistic end of a realistic range.</p>
+</section>
+
+<section id="faq">
+  <h2>Frequently asked questions</h2>
+
+  <details><summary>How much will my salary increase under the 8th Pay Commission?</summary>
+  <div class="body"><p>At the most widely projected fitment factor of 1.83, gross pay rises roughly 15%, while basic pay alone rises about 83%. The difference is dearness allowance being absorbed into basic and reset to zero. Use the calculator above for your own level and city class.</p></div></details>
+
+  <details><summary>Why is my gross increase so much smaller than the fitment factor?</summary>
+  <div class="body"><p>Because you currently draw 63% DA on top of your basic, and after revision you draw none. The fitment factor has to cover that absorption before it delivers anything new. Only the portion above 1.60 is a real increase.</p></div></details>
+
+  <details><summary>Will my take-home pay go up by the same amount?</summary>
+  <div class="body"><p>No. Take-home is after NPS contribution, income tax and other deductions, all of which rise with gross pay. NPS is 10% of basic plus DA, so a higher basic increases that deduction. Expect take-home to rise by less than gross.</p></div></details>
+
+  <details><summary>Does the hike apply from January 2026?</summary>
+  <div class="body"><p>The reference date is 1 January 2026, so pay is expected to be revised retrospectively from then, with the gap paid as arrears. Actual implementation is likely during 2027.</p></div></details>
+</section>
+
+<div class="related">
+  <a href="/"><b>Salary calculator</b><span>The full breakdown, allowance by allowance.</span></a>
+  <a href="/8th-pay-commission-fitment-factor"><b>Fitment factor explained</b><span>Why the number is probably 1.83, not 2.86.</span></a>
+  <a href="/8th-pay-commission-arrears"><b>Arrears calculator</b><span>What the back-pay comes to.</span></a>
+  <a href="/8th-pay-commission-da-merger"><b>DA merger</b><span>What happens to your 63% dearness allowance.</span></a>
+</div>

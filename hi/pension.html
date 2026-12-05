@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="dd7LBMSSNkDn6VwpKtwBdqEtPwZ8GqEfHsp0XcoKDco">
+<title>8वां वेतन आयोग पेंशन कैलकुलेटर — संशोधित पेंशन और एरियर</title>
+<meta name="description" content="8वें वेतन आयोग में आपकी पेंशन कितनी बढ़ेगी? महंगाई राहत समायोजन के बाद की वास्तविक बढ़ोतरी देखें।">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<link rel="canonical" href="https://8thpay.pages.dev/hi/pension">
+<link rel="alternate" hreflang="en" href="https://8thpay.pages.dev/8th-pay-commission-pension">
+<link rel="alternate" hreflang="hi" href="https://8thpay.pages.dev/hi/pension">
+<link rel="alternate" hreflang="x-default" href="https://8thpay.pages.dev/8th-pay-commission-pension">
+<meta property="og:type" content="website">
+<meta property="og:title" content="8वां वेतन आयोग पेंशन कैलकुलेटर — संशोधित पेंशन और एरियर">
+<meta property="og:description" content="8वें वेतन आयोग में आपकी पेंशन कितनी बढ़ेगी? महंगाई राहत समायोजन के बाद की वास्तविक बढ़ोतरी देखें।">
+<meta property="og:url" content="https://8thpay.pages.dev/hi/pension">
+<meta property="og:locale" content="hi_IN">
+<link rel="stylesheet" href="/s.css">
+</head>
+<body>
+<div class="utility">
+  <div class="wrap">
+    <span class="indep">स्वतंत्र सूचनात्मक वेबसाइट। भारत सरकार से संबद्ध नहीं।</span>
+    <nav class="langs" aria-label="Language"><a href="/" lang="en">English</a><a href="/hi/" aria-current="true" lang="hi">हिन्दी</a></nav>
+  </div>
+</div>
+
+<div class="masthead">
+  <div class="wrap">
+    <a class="wordmark" href="/hi/">
+      <span class="mark" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+      <span><b>8वां वेतन आयोग कैलकुलेटर</b><span>संशोधित वेतन, एरियर और वास्तविक बढ़ोतरी</span></span>
+    </a>
+    <a class="official" href="https://8cpc.gov.in" rel="external noopener" target="_blank">8वां केंद्रीय वेतन आयोग</a>
+  </div>
+</div>
+
+<nav class="sitenav" aria-label="Sections"><div class="wrap"><a href="/hi/">कैलकुलेटर</a><a href="/hi/fitment-factor">फिटमेंट फैक्टर</a><a href="/hi/arrears">एरियर</a><a href="/hi/pension" aria-current="page">पेंशन</a><a href="/hi/pay-matrix">वेतन मैट्रिक्स</a><a href="/hi/about">हमारे बारे में</a></div></nav>
+
+<div class="ticker">
+  <div class="wrap">
+    <b>ताज़ा</b>
+    <span>JPMorgan ने <strong>1.83</strong> फिटमेंट फैक्टर का अनुमान लगाया है — गणना (1 + 0.60) × 1.14। यह वही वास्तविक बढ़ोतरी है जो 7वें वेतन आयोग ने दी थी। कोई आधिकारिक आंकड़ा घोषित नहीं हुआ है। <time datetime="2026-12-05">5 दिसंबर 2026</time></span>
+  </div>
+</div>
+
+<div class="wrap">
+<div class="pagehead">
+  <p class="eyebrow">केंद्रीय पेंशनभोगी · 8वां वेतन आयोग</p>
+  <h1>8वां वेतन आयोग पेंशन कैलकुलेटर</h1>
+  <p class="standfirst">पेंशनभोगियों का मामला सबसे साफ है। न HRA, न परिवहन भत्ता — सिर्फ मूल पेंशन और उस पर महंगाई राहत। यानी <b>जिस DA समायोजन को सब नजरअंदाज करते हैं, यहां वही पूरी कहानी है।</b></p>
+</div>
+
+<div class="absorb" id="absorbBox"></div>
+
+<dl class="stats">
+  <div><dt>वर्तमान DR</dt><dd>63%<small>1 जुलाई 2026 से</small></dd></div>
+  <div><dt>न्यूनतम मूल पेंशन</dt><dd>₹9,000<small>DR सहित ₹14,670</small></dd></div>
+  <div class="ok"><dt>संभावित न्यूनतम</dt><dd id="p_min">—<small>चुने गए फैक्टर पर</small></dd></div>
+  <div><dt>पारिवारिक पेंशन</dt><dd>30%<small>अंतिम मूल वेतन का</small></dd></div>
+</dl>
+
+<section id="calculator">
+  <h2>अपनी संशोधित पेंशन जानें</h2>
+  <p class="sectionsub">अपनी वर्तमान <strong>मूल पेंशन</strong> भरें — यानी महंगाई राहत जोड़ने से पहले वाला आंकड़ा।</p>
+
+  <div class="calc">
+    <div class="grid">
+      <div class="field">
+        <label for="pBasic">वर्तमान मूल पेंशन <span class="hint">DR से पहले। न्यूनतम ₹9,000।</span></label>
+        <input type="number" id="pBasic" value="25000" min="9000" step="100" inputmode="numeric">
+      </div>
+      <div class="field">
+        <label for="pImpl">संशोधित पेंशन कब से मिलेगी <span class="hint">इससे एरियर के महीने तय होते हैं</span></label>
+        <select id="pImpl">
+          <option value="2027-07">जुलाई 2027 — 18 महीने</option>
+          <option value="2027-11" selected>नवंबर 2027 — 22 महीने</option>
+          <option value="2028-01">जनवरी 2028 — 24 महीने</option>
+          <option value="2028-04">अप्रैल 2028 — 27 महीने</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="slider-box">
+      <div class="slider-head">
+        <label for="pFF"><strong>फिटमेंट फैक्टर</strong></label>
+        <span class="ff" id="pFFVal">1.83</span>
+      </div>
+      <input type="range" id="pFF" min="1.60" max="3.83" step="0.01" value="1.83">
+      <div class="ticks"><span>1.60</span><span>2.00</span><span>2.57</span><span>3.20</span><span>3.83</span></div>
+      <div class="chips" id="chips"></div>
+      <p class="sectionsub" id="pNote" style="margin:12px 0 0;font-size:14px"></p>
+    </div>
+
+    <div class="results" aria-live="polite">
+      <div class="headline">
+        <span class="lbl">संशोधित मूल पेंशन</span>
+        <span class="val" id="p_new">—</span>
+        <span class="delta" id="p_delta"></span>
+      </div>
+
+      <table class="out">
+        <tbody>
+          <tr class="grp"><td colspan="2">आज</td></tr>
+          <tr><td>मूल पेंशन</td><td id="p_cb">—</td></tr>
+          <tr><td>महंगाई राहत (63%)</td><td id="p_cdr">—</td></tr>
+          <tr class="tot"><td>कुल पेंशन</td><td id="p_ctot">—</td></tr>
+
+          <tr class="grp"><td colspan="2">संशोधन के बाद</td></tr>
+          <tr><td>मूल पेंशन</td><td id="p_nb">—</td></tr>
+          <tr class="muted"><td>महंगाई राहत (शून्य हो जाएगी)</td><td>₹0</td></tr>
+          <tr class="tot"><td>कुल पेंशन</td><td id="p_ntot">—</td></tr>
+        </tbody>
+      </table>
+
+      <div class="arrears">
+        <div><strong>एरियर (बकाया)</strong><div class="note" id="p_arrNote"></div></div>
+        <div class="big" id="p_arr">—</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <h2>पेंशन का मामला सबसे साफ क्यों है</h2>
+
+  <p>कार्यरत कर्मचारी के लिए वेतन संशोधन में कई चीजें एक साथ बदलती हैं — मूल वेतन, HRA, परिवहन भत्ता, और हर एक अलग तरह से। पेंशनभोगी के लिए सिर्फ दो आंकड़े हैं: मूल पेंशन, और उस पर महंगाई राहत।</p>
+
+  <div class="formula">
+    आज &nbsp;&nbsp;&nbsp;&nbsp;= मूल पेंशन × 1.63&nbsp;&nbsp;(मूल + 63% DR)<br>
+    संशोधित = मूल पेंशन × फिटमेंट फैक्टर&nbsp;&nbsp;(DR शून्य हो जाती है)
+  </div>
+
+  <p>यानी पूरा सवाल बस इतना है कि फिटमेंट फैक्टर <strong>1.63</strong> से ऊपर है या नहीं। उससे नीचे कुछ भी हुआ तो पेंशनभोगी को आज से <em>कम</em> मिलेगा। 1.83 के फैक्टर पर कुल पेंशन लगभग <strong>12%</strong> बढ़ती है — 83% नहीं।</p>
+
+  <div class="callout good">
+    <p><strong>इसीलिए पेंशन से जुड़ी खबरें इतनी भ्रामक हैं।</strong> आपको "67% पेंशन बढ़ोतरी" जैसी सुर्खियां और 2.5, 3.0, 3.5 जैसे फैक्टर पर बनी गणनाएं दिखेंगी। इनमें से किसी को भी 1.63 से भाग दीजिए और देखिए कि पेंशनभोगी को असल में कितना मिलेगा। 3.0 का फैक्टर मतलब पेंशन में 84% वास्तविक बढ़ोतरी — भारत के इतिहास के सबसे उदार आयोग से भी दोगुनी से ज्यादा।</p>
+  </div>
+
+  <h3>संदर्भ तिथि अब भी लागू है</h3>
+  <p>आयोग का गणित <strong>1 जनवरी 2026</strong> के DA पर आधारित है, जब वह 60% था — इसीलिए इस वेबसाइट पर 1.60 को समायोजन आधार माना गया है। उसके बाद DR बढ़कर 63% हो गई, इसलिए आपकी <em>वर्तमान</em> कुल पेंशन मूल का 1.63 गुना है। ऊपर दोनों आंकड़े दिखाए गए हैं, ताकि फर्क साफ दिखे और एक को दूसरे की जगह चुपचाप न रख दिया जाए।</p>
+</section>
+
+<section id="rules">
+  <h2>पेंशन कैसे तय होती है</h2>
+
+  <h3>सामान्य पेंशन</h3>
+  <p>पेंशन अंतिम मूल वेतन का <strong>50%</strong> होती है, या पिछले दस महीनों के औसत परिलब्धियों का 50% — जो भी अधिक लाभकारी हो। पूरी पेंशन के लिए कम से कम 20 साल की अर्हक सेवा जरूरी है।</p>
+
+  <h3>पारिवारिक पेंशन</h3>
+  <p>पारिवारिक पेंशन अंतिम मूल वेतन का <strong>30%</strong> होती है, और उस पर भी वही ₹9,000 की न्यूनतम सीमा लागू है। सेवा के दौरान मृत्यु पर पहले दस वर्ष, या सेवानिवृत्ति के बाद सात वर्ष — जो कम हो — के लिए 50% की बढ़ी हुई दर मिलती है।</p>
+
+  <h3>न्यूनतम</h3>
+  <p>7वें वेतन आयोग की न्यूनतम मूल पेंशन <strong>₹9,000</strong> है, जो 63% DR जोड़ने पर ₹14,670 बनती है। 8वां आयोग इसे फिर से तय करेगा। 1.83 के फैक्टर पर यह लगभग ₹16,500 होगी — ऊपर पैनल में यही आंकड़ा है, जो स्लाइडर हिलाने पर बदलता है।</p>
+
+  <div class="callout">
+    <p><strong>यह कैलकुलेटर क्या शामिल नहीं करता।</strong> कम्यूटेशन — पेंशन का कुछ हिस्सा एकमुश्त रकम के बदले देना — मासिक आंकड़ा पंद्रह साल तक घटा देता है। 80 वर्ष की आयु से अतिरिक्त पेंशन मिलती है और आगे चरणों में बढ़ती है। ऊपर की गणना में ये दोनों शामिल नहीं हैं।</p>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>अक्सर पूछे जाने वाले सवाल</h2>
+
+  <details><summary>8वें वेतन आयोग में मेरी पेंशन कितनी बढ़ेगी?</summary>
+  <div class="body"><p>सबसे ज्यादा अनुमानित 1.83 फिटमेंट फैक्टर पर, आज आपको जो मिल रहा है उससे कुल पेंशन लगभग 12% बढ़ेगी, क्योंकि आपकी मौजूदा कुल पेंशन में पहले से 63% महंगाई राहत शामिल है। अकेले मूल पेंशन लगभग 83% बढ़ती है, पर वह आंकड़ा अपने आप में भ्रामक है — उसी समय DR शून्य हो जाती है। अपना आंकड़ा ऊपर कैलकुलेटर से निकालें।</p></div></details>
+
+  <details><summary>क्या पेंशन पर भी वही फिटमेंट फैक्टर लगता है?</summary>
+  <div class="body"><p>हां। अब तक हर वेतन आयोग ने मूल पेंशन पर वही फिटमेंट फैक्टर लगाया है जो मूल वेतन पर। 7वें आयोग ने दोनों पर 2.57 लगाया था। 8वां आयोग इससे अलग करेगा, ऐसा कोई संकेत नहीं है।</p></div></details>
+
+  <details><summary>महंगाई राहत का क्या होगा?</summary>
+  <div class="body"><p>वह संशोधित मूल पेंशन में मिला दी जाती है और शून्य कर दी जाती है — ठीक वैसे ही जैसे कार्यरत कर्मचारियों के लिए DA के साथ होता है। उसके बाद अगले संशोधन चक्र से वह फिर से जुड़ना शुरू होती है, आपकी नई और ज्यादा मूल पेंशन पर।</p></div></details>
+
+  <details><summary>क्या पेंशनभोगियों को एरियर मिलेगा?</summary>
+  <div class="body"><p>हां, कार्यरत कर्मचारियों के समान आधार पर। अगर पेंशन 1 जनवरी 2026 की संदर्भ तिथि से पिछली तारीख से संशोधित होती है, तो लागू होने तक हर महीने का अंतर एरियर के रूप में देय होगा। ऊपर का कैलकुलेटर आपकी अपनी पेंशन पर कुल रकम दिखाता है।</p></div></details>
+
+  <details><summary>न्यूनतम पेंशन कितनी हो जाएगी?</summary>
+  <div class="body"><p>7वें आयोग की ₹9,000 की न्यूनतम पेंशन 1.83 फैक्टर पर लगभग ₹16,500 और 2.00 पर ₹18,000 हो जाएगी। चर्चित 2.86 पर ₹25,800 बनेगी, पर उसका मतलब किसी भी मिसाल से कहीं ज्यादा वास्तविक बढ़ोतरी होगी। अभी कुछ भी घोषित नहीं हुआ।</p></div></details>
+
+  <details><summary>क्या यह पारिवारिक पेंशन पर भी लागू है?</summary>
+  <div class="body"><p>हां। पारिवारिक पेंशन भी मौजूदा पारिवारिक पेंशन पर वही फिटमेंट फैक्टर लगाकर संशोधित होती है। ऊपर कैलकुलेटर में अपनी वर्तमान मूल पारिवारिक पेंशन भरें, आंकड़े सीधे लागू होंगे।</p></div></details>
+</section>
+
+<div class="related">
+  <a href="/hi/"><b>वेतन कैलकुलेटर</b><span>कार्यरत कर्मचारियों के लिए, HRA और परिवहन भत्ते सहित।</span></a>
+  <a href="/hi/fitment-factor"><b>फिटमेंट फैक्टर</b><span>1.83 यथार्थवादी क्यों है और 2.86 क्यों नहीं।</span></a>
+  <a href="/hi/arrears"><b>एरियर कैलकुलेटर</b><span>जनवरी 2026 से कितना बकाया बनेगा।</span></a>
+  <a href="/8th-pay-commission-pension" lang="en"><b>Read in English</b><span>The English pension calculator.</span></a>
+</div>
+
+</div>
+<footer class="sitefoot">
+  <div class="wrap">
+    <div class="footcols">
+      <div>
+        <h4>8वां वेतन आयोग कैलकुलेटर</h4>
+        <p>केंद्र सरकार के कर्मचारियों और पेंशनभोगियों के लिए एक स्वतंत्र अनुमान उपकरण। हम सिर्फ फिटमेंट फैक्टर नहीं, बल्कि DA समायोजन के बाद की वास्तविक बढ़ोतरी दिखाते हैं।</p>
+        <p class="helpline">वर्तमान DA 63% · HRA 30/20/10<br>अद्यतन 5 दिसंबर 2026</p>
+      </div>
+      <div><h4>कैलकुलेटर और गाइड</h4><ul><li><a href="/hi/">वेतन कैलकुलेटर</a></li><li><a href="/hi/fitment-factor">फिटमेंट फैक्टर</a></li><li><a href="/hi/arrears">एरियर कैलकुलेटर</a></li><li><a href="/hi/pension">पेंशन कैलकुलेटर</a></li><li><a href="/hi/pay-matrix">वेतन मैट्रिक्स</a></li></ul></div>
+      <div><h4>आधिकारिक पोर्टल</h4><ul><li><a href="https://8cpc.gov.in" rel="external noopener" target="_blank">8वां केंद्रीय वेतन आयोग</a></li><li><a href="https://doe.gov.in" rel="external noopener" target="_blank">व्यय विभाग</a></li><li><a href="https://finmin.gov.in" rel="external noopener" target="_blank">वित्त मंत्रालय</a></li><li><a href="https://egazette.gov.in" rel="external noopener" target="_blank">भारत का राजपत्र</a></li><li><a href="https://pib.gov.in" rel="external noopener" target="_blank">पत्र सूचना कार्यालय</a></li><li><a href="https://dopt.gov.in" rel="external noopener" target="_blank">कार्मिक एवं प्रशिक्षण विभाग</a></li><li><a href="https://pensionersportal.gov.in" rel="external noopener" target="_blank">पेंशनभोगी पोर्टल</a></li></ul></div>
+      <div><h4>इस वेबसाइट के बारे में</h4><ul><li><a href="/hi/about">हमारे बारे में</a></li><li><a href="/disclaimer">अस्वीकरण</a></li><li><a href="/privacy-policy">गोपनीयता नीति</a></li><li><a href="/sitemap.xml">XML साइटमैप</a></li><li><a href="/" lang="en">View in English</a></li></ul></div>
+    </div>
+    <div class="disclaimer"><b>अस्वीकरण।</b> यह एक स्वतंत्र, गैर-सरकारी अनुमान उपकरण है। इसका भारत सरकार, वित्त मंत्रालय या 8वें केंद्रीय वेतन आयोग से कोई संबंध नहीं है। आयोग ने अभी तक कोई फिटमेंट फैक्टर, वेतन मैट्रिक्स, भत्ता संरचना या लागू होने की तारीख घोषित नहीं की है। यहां दिया गया हर आंकड़ा सार्वजनिक चर्चा में मौजूद परिदृश्यों पर आधारित अनुमान है और इसे वित्तीय निर्णयों का आधार न बनाएं। आधिकारिक जानकारी के लिए केवल आयोग की अपनी वेबसाइट <a href="https://8cpc.gov.in" rel="external noopener" target="_blank">8cpc.gov.in</a> और राजपत्र अधिसूचनाएं देखें।</div>
+    <div class="colophon"><span>© 2026 8वां वेतन आयोग कैलकुलेटर</span><span>अद्यतन 5 दिसंबर 2026</span></div>
+  </div>
+</footer>
+
+<script src="/calc.js"></script>
+<script src="/page.js"></script>
+
+</body>
+</html>
