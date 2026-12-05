@@ -26,3 +26,8 @@
 # IndexNow verification key. Must be served as text/plain or Bing rejects it.
 /895bc9ef2bf5f23097a1fe84a9dcb135.txt
   Content-Type: text/plain; charset=utf-8
+
+# Self-hosted font subsets. Immutable filenames, so cache hard.
+/fonts/*
+  Content-Type: font/woff2
+  Cache-Control: public, max-age=31536000, immutable
